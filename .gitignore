@@ -1,0 +1,31 @@
+# Quartus generated files
+**/db/
+**/incremental_db/
+**/output_files/
+**/simulation/questa/
+
+# Quartus reports
+*.rpt
+*.summary
+*.smsg
+
+# Temporary files
+*.bak
+*.tmp
+*.log
+*.qws
+
+# Questa generated files
+transcript
+vsim.wlf
+modelsim.ini
+rtl_work/
+work/
+
+# Licenses
+*.lic
+*_lic.dat
+
+# Operating system
+.DS_Store
+Thumbs.db
